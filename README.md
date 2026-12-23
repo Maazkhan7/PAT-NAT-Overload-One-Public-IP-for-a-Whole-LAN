@@ -60,6 +60,8 @@ The lab has two phases:
 
 ## 🗺 Topology
 
+![Network topology](images/topology.png)
+
 ```
    ┌────────────── Private Network ───────────────┐          ┌──── ISP ────┐
    │                                              │          │             │
@@ -438,6 +440,34 @@ NAT*: s=1.1.1.2, d=1.1.1.1->192.168.1.4 [30]
 - [ ] Static NAT for a server with inbound access (port forwarding)
 - [ ] PAT with a pool of public addresses
 - [ ] NAT with a Standard ACL vs an Extended ACL
+
+---
+
+## 📸 Screenshots
+
+**NAT router ping**
+
+![NAT router ping](images/01-nat-router-ping.png)
+
+**NAT router configuration**
+
+![NAT router configuration](images/02-nat-router-configuration.png)
+
+**NAT router NAT statistics NAT translations**
+
+![NAT router NAT statistics NAT translations](images/03-nat-router-nat-statistics-nat-translations.png)
+
+**NAT router access lists**
+
+![NAT router access lists](images/04-nat-router-access-lists.png)
+
+**NAT router configuration**
+
+![NAT router configuration](images/05-nat-router-configuration.png)
+
+**NAT router configuration**
+
+![NAT router configuration](images/06-nat-router-configuration.png)
 
 ---
 
